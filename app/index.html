@@ -1,0 +1,51 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <title> Project Preview </title>
+    <script src="https://ui5.sap.com/1.136.9/resources/sap-ui-core.js" 
+            id="sap-ui-bootstrap"
+            data-sap-ui-theme="sap_horizon"
+            data-sap-ui-bindingSyntax="complex" 
+            data-sap-ui-xx-bindingSyntax="complex"
+            data-sap-ui-resourceroots='{"assets": "assets"}' 
+            data-sap-ui-libs="sap.m,sap.uxap,sap.ui.layout,sap.f">
+    </script>
+    <link rel="stylesheet" href="assets/preview.css">
+</head>
+
+<body id="body" class="sapUiBody">
+    <script>
+        "use strict";
+        sap.ui.localResources("assets");
+        (function (jQuery, App, Page) {
+            sap.ui.getCore().attachInit(function () {
+                sap.ui.define([
+                    "sap/ui/core/mvc/Controller",
+                    "sap/ui/model/json/JSONModel"
+                ], function (Controller, JSONModel) {
+                    return Controller.extend("PreviewController", {
+                        onInit: function () {
+
+                            const data = {"Services":[{"ServiceName":"reg_incidencias_mantSrv","DetailsURL":"./service/reg_incidencias_mant/","Metadata":"./service/reg_incidencias_mant/$metadata","Entities":[{"Name":"Incidents","URL":"./service/reg_incidencias_mant/Incidents","FioriURL":"$fiori-preview/reg_incidencias_mantSrv/Incidents#preview-app"},{"Name":"Equipments","URL":"./service/reg_incidencias_mant/Equipments","FioriURL":"$fiori-preview/reg_incidencias_mantSrv/Equipments#preview-app"},{"Name":"Attachments","URL":"./service/reg_incidencias_mant/Attachments","FioriURL":"$fiori-preview/reg_incidencias_mantSrv/Attachments#preview-app"},{"Name":"IncidentUpdates","URL":"./service/reg_incidencias_mant/IncidentUpdates","FioriURL":"$fiori-preview/reg_incidencias_mantSrv/IncidentUpdates#preview-app"},{"Name":"IncidentStatus","URL":"./service/reg_incidencias_mant/IncidentStatus","FioriURL":"$fiori-preview/reg_incidencias_mantSrv/IncidentStatus#preview-app"},{"Name":"IncidentPriority","URL":"./service/reg_incidencias_mant/IncidentPriority","FioriURL":"$fiori-preview/reg_incidencias_mantSrv/IncidentPriority#preview-app"},{"Name":"IncidentType","URL":"./service/reg_incidencias_mant/IncidentType","FioriURL":"$fiori-preview/reg_incidencias_mantSrv/IncidentType#preview-app"},{"Name":"User","URL":"./service/reg_incidencias_mant/User","FioriURL":"$fiori-preview/reg_incidencias_mantSrv/User#preview-app"}],"EntitiesCount":8}]}
+                            this.getView().setModel(new JSONModel(data));
+                        }
+                    });
+                });
+                var oApp = new App()
+                var previewView = sap.ui.view({
+                    viewName: "assets.Preview",
+                    type: sap.ui.core.mvc.ViewType.XML
+                });
+                oApp.addPage(new Page({
+                    content: [previewView],
+                    showHeader: false
+                })).placeAt("content");
+            });
+
+        }(jQuery, sap.m.App, sap.m.Page));
+    </script>
+    <div id="content"></div>
+</body>
+
+</html>

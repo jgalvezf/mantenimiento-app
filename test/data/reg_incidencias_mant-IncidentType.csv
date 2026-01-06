@@ -1,0 +1,13 @@
+code;label;sortOrder
+electro;Electricity;1
+ventilation;Ventilation;2
+air_conditioning;Air Conditioning;3
+lightning;Lighting;4
+cleaning;Cleaning;5
+MECH;Mecánica;10
+ELEC;Eléctrica;20
+HORN;Horno;30
+AIRC;Aire acondicionado;40
+SAFETY;Seguridad;50
+MAINT;Mant. preventivo;60
+OTHER;Otro;70

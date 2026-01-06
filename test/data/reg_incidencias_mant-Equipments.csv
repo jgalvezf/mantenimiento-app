@@ -1,0 +1,11 @@
+ID;createdAt;createdBy;modifiedAt;modifiedBy;equipmentId;description;locationText
+6fec4c97-05e4-4498-aade-2916d00ca612;2026-01-02T10:12:55-0500;createdBy5055;2026-01-02T10:12:55-0500;modifiedBy9218;equipmentId6233;Conveyor Belt;Assembly Line 1
+dd494394-5839-4195-8db4-7091c0ffe314;2026-01-02T10:12:55-0500;createdBy265;2026-01-02T10:12:55-0500;modifiedBy6527;equipmentId2380;Robotic Arm;Welding Station 3
+c4d5669a-dbca-4193-95a5-e7d7bdab3f5d;2026-01-02T10:12:55-0500;createdBy9228;2026-01-02T10:12:55-0500;modifiedBy8487;equipmentId8999;Hydraulic Press;Press Area 2
+34ceda84-5efb-434d-a7f7-d3f8e874c5c9;2026-01-02T10:12:55-0500;createdBy3445;2026-01-02T10:12:55-0500;modifiedBy2705;equipmentId9062;CNC Machine;Machining Center 5
+8d62ac07-f143-4f1a-986e-e2d7b7708474;2026-01-02T10:12:55-0500;createdBy8243;2026-01-02T10:12:55-0500;modifiedBy933;equipmentId4704;Forklift;Warehouse Section A
+e2e04f74-1c66-4291-9df0-632276bb43e7;2026-01-02T10:12:55-0500;createdBy3656;2026-01-02T10:12:55-0500;modifiedBy7885;equipmentId9357;Packaging Machine;Packaging Area 4
+01feef6b-93af-4a0f-80e6-350e6f286fbc;2026-01-02T10:12:55-0500;createdBy8189;2026-01-02T10:12:55-0500;modifiedBy1799;equipmentId2965;Cooling System;HVAC Zone 1
+9a5da246-f939-4ae5-9ccd-2989e6852e3e;2026-01-02T10:12:55-0500;createdBy5482;2026-01-02T10:12:55-0500;modifiedBy2426;equipmentId1223;Generator;Power Supply Room
+6f7ea2ed-6653-46d3-9c93-526eeecb39a2;2026-01-02T10:12:55-0500;createdBy2520;2026-01-02T10:12:55-0500;modifiedBy7350;equipmentId322;Air Compressor;Maintenance Area
+cbae2458-0a81-4653-8956-c817708d2540;2026-01-02T10:12:55-0500;createdBy5034;2026-01-02T10:12:55-0500;modifiedBy518;equipmentId1202;Water Pump;Utility Section
