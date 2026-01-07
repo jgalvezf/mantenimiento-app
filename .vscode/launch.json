@@ -12,7 +12,7 @@
       ],
       "console": "internalConsole",
       "internalConsoleOptions": "openOnSessionStart",
-      "type": "pwa-node",
+      "type": "node",
       "cwd": "${workspaceFolder}",
       "preLaunchTask": "PreLaunchTask for Run reg_incidencias_mant",
       "envFile": "${workspaceFolder}/env/.env1",

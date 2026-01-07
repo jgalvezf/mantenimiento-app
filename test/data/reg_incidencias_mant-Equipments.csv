@@ -1,11 +1,11 @@
-ID;createdAt;createdBy;modifiedAt;modifiedBy;equipmentId;description;locationText
-6fec4c97-05e4-4498-aade-2916d00ca612;2026-01-02T10:12:55-0500;createdBy5055;2026-01-02T10:12:55-0500;modifiedBy9218;equipmentId6233;Conveyor Belt;Assembly Line 1
-dd494394-5839-4195-8db4-7091c0ffe314;2026-01-02T10:12:55-0500;createdBy265;2026-01-02T10:12:55-0500;modifiedBy6527;equipmentId2380;Robotic Arm;Welding Station 3
-c4d5669a-dbca-4193-95a5-e7d7bdab3f5d;2026-01-02T10:12:55-0500;createdBy9228;2026-01-02T10:12:55-0500;modifiedBy8487;equipmentId8999;Hydraulic Press;Press Area 2
-34ceda84-5efb-434d-a7f7-d3f8e874c5c9;2026-01-02T10:12:55-0500;createdBy3445;2026-01-02T10:12:55-0500;modifiedBy2705;equipmentId9062;CNC Machine;Machining Center 5
-8d62ac07-f143-4f1a-986e-e2d7b7708474;2026-01-02T10:12:55-0500;createdBy8243;2026-01-02T10:12:55-0500;modifiedBy933;equipmentId4704;Forklift;Warehouse Section A
-e2e04f74-1c66-4291-9df0-632276bb43e7;2026-01-02T10:12:55-0500;createdBy3656;2026-01-02T10:12:55-0500;modifiedBy7885;equipmentId9357;Packaging Machine;Packaging Area 4
-01feef6b-93af-4a0f-80e6-350e6f286fbc;2026-01-02T10:12:55-0500;createdBy8189;2026-01-02T10:12:55-0500;modifiedBy1799;equipmentId2965;Cooling System;HVAC Zone 1
-9a5da246-f939-4ae5-9ccd-2989e6852e3e;2026-01-02T10:12:55-0500;createdBy5482;2026-01-02T10:12:55-0500;modifiedBy2426;equipmentId1223;Generator;Power Supply Room
-6f7ea2ed-6653-46d3-9c93-526eeecb39a2;2026-01-02T10:12:55-0500;createdBy2520;2026-01-02T10:12:55-0500;modifiedBy7350;equipmentId322;Air Compressor;Maintenance Area
-cbae2458-0a81-4653-8956-c817708d2540;2026-01-02T10:12:55-0500;createdBy5034;2026-01-02T10:12:55-0500;modifiedBy518;equipmentId1202;Water Pump;Utility Section
+ID,createdAt,createdBy,modifiedAt,modifiedBy,equipmentId,description,locationText
+3b2e6916-db47-496e-b66b-6407d250f516,2026-01-04T06:06:00-0500,u_tech1,2026-01-05T20:06:00-0500,u_sup2,EQ-2026-0001,Bomba centrífuga,Subestación Eléctrica
+52afba0d-0f3a-49ba-9101-bafb908b300b,2025-12-24T00:53:00-0500,u_tech2,2025-12-24T05:53:00-0500,u_sup2,EQ-2026-0002,Ventilador axial,Oficinas - 3er piso
+5a695da6-aa91-4700-973b-dcbc8053dc2c,2025-12-26T23:48:00-0500,u_maria,2025-12-27T01:48:00-0500,u_sup1,EQ-2026-0003,Faja transportadora,Planta 1 - Línea A
+db4dfead-df91-4f70-bd1c-28e0d12ee3d3,2025-12-11T10:05:00-0500,u_maria,2025-12-12T10:05:00-0500,u_sup2,EQ-2026-0004,Generador,Subestación Eléctrica
+4e935fb4-b920-4e1c-ac23-e762afbadc78,2025-12-12T06:50:00-0500,u_tech1,2025-12-13T04:50:00-0500,u_sup1,EQ-2026-0005,Faja transportadora,Subestación Eléctrica
+5b91b8e9-6b33-4848-a32f-af1408d21d3c,2025-12-08T20:19:00-0500,u_maria,2025-12-10T10:19:00-0500,u_juan,EQ-2026-0006,Válvula de control,Subestación Eléctrica
+83001969-5c24-4100-b32f-74438f8d2978,2025-12-31T12:31:00-0500,u_tech2,2026-01-01T05:31:00-0500,u_sup1,EQ-2026-0007,Chiller,Oficinas - 3er piso
+f83cad7c-6c34-440f-8c3b-5321235842d0,2025-12-14T16:46:00-0500,u_bryan,2025-12-15T12:46:00-0500,u_tech2,EQ-2026-0008,Faja transportadora,Planta 1 - Línea A
+51aba6fc-dba0-4891-b056-3d287721cf0c,2025-12-31T23:04:00-0500,u_tech1,2026-01-01T12:04:00-0500,u_ana,EQ-2026-0009,Extractor industrial,Subestación Eléctrica
+9e397e12-13c0-4df5-9f47-3c7830bd1ab5,2025-12-24T13:44:00-0500,u_juan,2025-12-25T04:44:00-0500,u_sup2,EQ-2026-0010,Ventilador axial,Almacén Central

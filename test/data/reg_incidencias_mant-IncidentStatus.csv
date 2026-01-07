@@ -1,6 +1,6 @@
-code;label;isFinal
-created;Creada;false
-assigned;Asignada;false
-in_process;En Proceso;false
-attended;Atendida;false
-closed;Cerrada;true
+code,label,isFinal
+created,Creada,False
+in_process,En proceso,False
+assigned,Asignada,False
+attended,Atendida,False
+closed,Cerrada,True

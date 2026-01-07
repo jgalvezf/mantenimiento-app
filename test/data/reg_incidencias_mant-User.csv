@@ -1,7 +1,9 @@
 codigo_usuario,codigo_empleado,nombre,apellido,email,celular,empresa,area,cargo
-u_bryan,EMP-0007,Bryan,Lopez,bryan.lopez@sprintzero.pe,+51 999 111 222,Sprint Zero,Mantenimiento,Operador
-u_maria,EMP-0012,Maria,Ramos,maria.ramos@sprintzero.pe,+51 988 222 333,Sprint Zero,Operaciones,Operadora
-u_juan,EMP-0003,Juan,Quispe,juan.quispe@sprintzero.pe,+51 977 333 444,Sprint Zero,Mantenimiento,Técnico
-u_sup1,EMP-0101,Carlos,Salazar,carlos.salazar@sprintzero.pe,+51 966 444 555,Sprint Zero,Mantenimiento,Supervisor
-u_tech1,EMP-0205,Kevin,Medina,kevin.medina@sprintzero.pe,+51 955 555 666,Sprint Zero,Mantenimiento,Técnico
-u_tech2,EMP-0208,Andrea,Paredes,andrea.paredes@sprintzero.pe,+51 944 666 777,Sprint Zero,Electricidad,Técnica
+u_bryan,EMP2824,Bryan,Rojas,bryan.rojas@empresa.com,+51 913356886,ACME Perú S.A.C.,Seguridad,Supervisor
+u_maria,EMP4657,María,Gómez,maria.gómez@empresa.com,+51 928728463,ACME Perú S.A.C.,Mantenimiento,Técnico
+u_juan,EMP7912,Juan,Pérez,juan.pérez@empresa.com,+51 914265799,ACME Perú S.A.C.,Mantenimiento,Técnico
+u_sup1,EMP4582,Carlos,Salazar,carlos.salazar@empresa.com,+51 941227216,ACME Perú S.A.C.,Mantenimiento,Supervisor
+u_sup2,EMP9928,Lucía,Vega,lucia.vega@empresa.com,+51 966306997,ACME Perú S.A.C.,Operaciones,Planner
+u_tech1,EMP5557,Pedro,Quispe,pedro.quispe@empresa.com,+51 910872248,ACME Perú S.A.C.,Operaciones,Planner
+u_tech2,EMP6574,Diego,Torres,diego.torres@empresa.com,+51 947295260,ACME Perú S.A.C.,Operaciones,Supervisor
+u_ana,EMP6514,Ana,Flores,ana.flores@empresa.com,+51 923718431,ACME Perú S.A.C.,Mantenimiento,Planner

@@ -15,7 +15,7 @@ entity Incidents : cuid, managed
     description : String(500);
     latitude : Decimal(9,6);
     longitude : Decimal(9,6);
-    user : Association to one reg_incidencias_mant.User on user.codigo_usuario = $self.user.codigo_usuario;
+    user : Association to one reg_incidencias_mant.User;
     incidentType : Association to one reg_incidencias_mant.IncidentType;
     priority : Association to one reg_incidencias_mant.IncidentPriority;
     status : Association to one reg_incidencias_mant.IncidentStatus;
@@ -67,7 +67,7 @@ entity IncidentUpdates : cuid, managed
     newStatus : String(20);
     comment : String(500);
     changedAt : Timestamp;
-    changedBy : Association to one reg_incidencias_mant.User on changedBy.codigo_usuario = $self.changedBy.codigo_usuario;
+    changedBy : Association to one reg_incidencias_mant.User;
     incident : Association to one reg_incidencias_mant.Incidents;
 }
 
