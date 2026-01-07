@@ -67,7 +67,8 @@
         "gen-entrypoint"
       ],
       "dependsOn": [
-        "BuildMDK"
+        "BuildMDK",
+        "DeployToHANADB:.env1"
       ],
       "options": {
         "cwd": "${workspaceFolder}"
